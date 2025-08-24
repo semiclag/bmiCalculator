@@ -1,0 +1,163 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Layout */
+body {
+  background: #f0f2f5;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Titles */
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+/* Form fields */
+.grid {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.field label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+  display: block;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #4338ca;
+}
+
+.btn-accent {
+  background: #10b981;
+}
+
+.btn-accent:hover {
+  background: #059669;
+}
+
+/* Accordion (for BMI Result) */
+.accordion {
+  margin: 20px 0;
+}
+
+.acc-head {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #eee;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.acc-panel {
+  display: none;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.ranges {
+  list-style: none;
+}
+
+.ranges li {
+  padding: 4px 0;
+  font-size: 14px;
+}
+
+.c-gray { color: #666; }
+.c-green { color: #10b981; }
+.c-amber { color: #f59e0b; }
+.c-red { color: #ef4444; }
+
+/* Output box (BMI Result) */
+.output {
+  margin-top: 15px;
+  padding: 12px;
+  text-align: center;
+  border-radius: 6px;
+  background: #f0f2f5;
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+  min-height: 30px;
+}
+
+/* Hint text (BMI Convert) */
+.hint {
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Link back */
+.link {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Utility */
+.hide { display: none; }

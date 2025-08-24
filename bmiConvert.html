@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BMI Conversion</title>
+  <link rel="stylesheet" href="bmiStyle.css" />
+</head>
+<body class="bg">
+  <main class="card" id="convertCard">
+    <h1 class="title">BMI - Conversion Scale</h1>
+
+    <section id="inputs" class="grid">
+      <div class="field">
+        <label for="weightG">Enter weight (in g)</label>
+        <input id="weightG" type="number" min="0" placeholder="e.g. 73500" />
+        <button id="toKgBtn" class="btn">Convert to Kg</button>
+        <p id="kgOut" class="muted"></p>
+      </div>
+
+      <div class="field">
+        <label for="heightCm">Enter height (in cm)</label>
+        <input id="heightCm" type="number" min="0" placeholder="e.g. 173" />
+        <button id="toMBtn" class="btn">Convert to m</button>
+        <p id="mOut" class="muted"></p>
+      </div>
+    </section>
+
+    <div id="hint" class="hint">
+      Fill both boxes and tap the convert buttons. When both are valid, a
+      <em>Proceed</em> button will appear.
+    </div>
+
+    <div id="proceedWrap" class="hide">
+      <hr />
+      <button id="proceedBtn" class="btn btn-accent">Proceed</button>
+    </div>
+  </main>
+
+  <!-- external JS -->
+  <script src="convert.js"></script>
+</body>
+</html>
